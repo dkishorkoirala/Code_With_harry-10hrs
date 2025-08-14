@@ -9,7 +9,7 @@ from openai import OpenAI
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-news_api = "fa246aea55354349938ba602c93869bc"
+# news_api = "your api key"
 
 def speak(text):
     engine.say(text)
@@ -31,7 +31,7 @@ def speak(text):
 def aiprocess(command):
         
     client = OpenAI(
-        api_key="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",
+        # api_key="your api",
     )
 
     completion =client.chat.completions.create(
